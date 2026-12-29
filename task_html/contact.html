@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact - User Form</title>
+</head>
+<body bgcolor="#FFFFFF">
+
+    <h1>Contact &amp; Feedback Form</h1>
+    <p>Fill out the form below to get in touch or share feedback about this internship website.</p>
+    <hr>
+
+    <form action="#" method="get">
+        <fieldset>
+            <legend><b>Personal Information</b></legend>
+
+            <!-- Text Input -->
+            <label for="fullname"><b>Full Name:</b></label><br>
+            <input type="text" id="fullname" name="fullname" size="40" placeholder="Enter your full name" required>
+            <br><br>
+
+            <!-- Email Input -->
+            <label for="email"><b>Email Address:</b></label><br>
+            <input type="email" id="email" name="email" size="40" placeholder="you@example.com" required>
+            <br><br>
+
+            <!-- Number Input -->
+            <label for="age"><b>Age:</b></label><br>
+            <input type="number" id="age" name="age" min="15" max="100" placeholder="20">
+            <br><br>
+
+            <!-- Select Dropdown -->
+            <label for="role"><b>Current Status:</b></label><br>
+            <select id="role" name="role">
+                <option value="">-- Select your status --</option>
+                <option value="student">College Student</option>
+                <option value="intern">Intern</option>
+                <option value="fresher">Fresher / Graduate</option>
+                <option value="professional">Working Professional</option>
+                <option value="other">Other</option>
+            </select>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend><b>Preferences &amp; Message</b></legend>
+
+            <!-- Radio Buttons -->
+            <p><b>Preferred Web Development Track:</b></p>
+            <input type="radio" id="track_frontend" name="track" value="frontend" checked>
+            <label for="track_frontend">Frontend Development</label><br>
+
+            <input type="radio" id="track_backend" name="track" value="backend">
+            <label for="track_backend">Backend Development</label><br>
+
+            <input type="radio" id="track_fullstack" name="track" value="fullstack">
+            <label for="track_fullstack">Full Stack Development</label>
+
+            <br><br>
+
+            <!-- Checkboxes -->
+            <p><b>Topics You Want to Learn Next:</b></p>
+            <input type="checkbox" id="topic_html" name="topics" value="html" checked>
+            <label for="topic_html">HTML5</label>
+
+            &nbsp;&nbsp;
+            <input type="checkbox" id="topic_css" name="topics" value="css">
+            <label for="topic_css">CSS3</label>
+
+            &nbsp;&nbsp;
+            <input type="checkbox" id="topic_js" name="topics" value="javascript">
+            <label for="topic_js">JavaScript</label>
+
+            &nbsp;&nbsp;
+            <input type="checkbox" id="topic_git" name="topics" value="git">
+            <label for="topic_git">Git &amp; GitHub</label>
+
+            <br><br>
+
+            <!-- Textarea -->
+            <label for="message"><b>Your Message:</b></label><br>
+            <textarea id="message" name="message" rows="5" cols="45" placeholder="Write your message or feedback here..."></textarea>
+        </fieldset>
+
+        <br>
+
+        <!-- Submit and Reset Buttons -->
+        <input type="submit" value="Submit Form">
+        &nbsp;&nbsp;
+        <input type="reset" value="Reset Form">
+    </form>
+
+</body>
+</html>
