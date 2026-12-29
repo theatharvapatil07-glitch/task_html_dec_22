@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Details - Lists &amp; Tables</title>
+</head>
+<body bgcolor="#FFFFFF">
+
+    <h1>Learning Details: Lists &amp; Tables</h1>
+    <hr>
+
+    <!-- Ordered List -->
+    <h2>1. Ordered List (My HTML Learning Roadmap)</h2>
+    <ol>
+        <li>Understand basic page structure (<code>&lt;html&gt;</code>, <code>&lt;head&gt;</code>, <code>&lt;body&gt;</code>)</li>
+        <li>Add headings, paragraphs, and text formatting tags</li>
+        <li>Insert links, images, and iframes for navigation</li>
+        <li>Organize information using lists and tables</li>
+        <li>Collect user input with HTML forms</li>
+    </ol>
+
+    <hr>
+
+    <!-- Unordered List -->
+    <h2>2. Unordered List (HTML Tags Used in This Project)</h2>
+    <ul>
+        <li>Navigation &amp; Media: <b>&lt;a&gt;</b>, <b>&lt;img&gt;</b>, <b>&lt;iframe&gt;</b></li>
+        <li>Text Formatting: <b>&lt;b&gt;</b>, <b>&lt;i&gt;</b>, <b>&lt;u&gt;</b>, <b>&lt;mark&gt;</b></li>
+        <li>Lists: <b>&lt;ol&gt;</b>, <b>&lt;ul&gt;</b>, <b>&lt;dl&gt;</b>, <b>&lt;dt&gt;</b>, <b>&lt;dd&gt;</b></li>
+        <li>Tables &amp; Forms: <b>&lt;table&gt;</b>, <b>&lt;form&gt;</b>, <b>&lt;input&gt;</b>, <b>&lt;select&gt;</b>, <b>&lt;textarea&gt;</b></li>
+    </ul>
+
+    <hr>
+
+    <!-- Description List -->
+    <h2>3. Description List (Key Web Terms)</h2>
+    <dl>
+        <dt><b>HTML</b></dt>
+        <dd>HyperText Markup Language &mdash; the standard language used to structure content on web pages.</dd>
+
+        <dt><b>Iframe</b></dt>
+        <dd>An inline frame (<code>&lt;iframe&gt;</code>) that embeds another HTML page inside the current page.</dd>
+
+        <dt><b>Attribute</b></dt>
+        <dd>Extra information placed inside an opening HTML tag, such as <code>src</code>, <code>href</code>, or <code>alt</code>.</dd>
+    </dl>
+
+    <hr>
+
+    <!-- HTML Table with caption, border, cellpadding, colspan, and rowspan -->
+    <h2>4. HTML Table (Weekly Internship Practice Schedule)</h2>
+    <table border="1" cellpadding="8" cellspacing="0" width="90%">
+        <caption><b>Weekly HTML Internship Timetable</b></caption>
+
+        <tr bgcolor="#DCEAF7">
+            <th>Day</th>
+            <th>Morning (10:00 AM - 12:00 PM)</th>
+            <th>Midday (12:00 PM - 1:00 PM)</th>
+            <th>Afternoon (1:00 PM - 3:00 PM)</th>
+        </tr>
+
+        <tr>
+            <td><b>Monday</b></td>
+            <td>HTML Basics &amp; Headings</td>
+            <!-- rowspan merges this Lunch Break cell across 3 rows -->
+            <td rowspan="3" align="center" bgcolor="#FFF8E1"><b>Lunch<br>Break</b></td>
+            <td>Text Formatting Practice</td>
+        </tr>
+
+        <tr>
+            <td><b>Tuesday</b></td>
+            <td>Images, Links &amp; Iframes</td>
+            <td>Social Footer Exercise</td>
+        </tr>
+
+        <tr>
+            <td><b>Wednesday</b></td>
+            <td>Lists &amp; Tables Lab</td>
+            <td>HTML Forms &amp; Inputs</td>
+        </tr>
+
+        <tr>
+            <td><b>Thursday</b></td>
+            <!-- colspan merges the remaining 3 columns into one full-width project row -->
+            <td colspan="3" align="center" bgcolor="#E8F5E9">
+                <b>Full-Day Mini Project Review &amp; Browser Testing</b>
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>

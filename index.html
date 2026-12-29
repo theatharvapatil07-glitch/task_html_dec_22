@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My HTML Multi-Page Website</title>
+</head>
+<body bgcolor="#F4F8FC">
+
+    <!-- Header & Top Navigation -->
+    <header align="center">
+        <h1>My Web Development Internship Website</h1>
+        <nav>
+            <hr>
+            <a href="home.html" target="content_frame"><b>Home</b></a> &nbsp;|&nbsp;
+            <a href="details.html" target="content_frame"><b>Details (Lists &amp; Table)</b></a> &nbsp;|&nbsp;
+            <a href="contact.html" target="content_frame"><b>Contact Form</b></a> &nbsp;|&nbsp;
+            <a href="frameset.html" target="_blank"><b>Bonus: Frameset View</b></a>
+            <hr>
+        </nav>
+    </header>
+
+    <!-- Main Iframe Container -->
+    <main align="center">
+        <iframe
+            src="home.html"
+            name="content_frame"
+            title="Main Content Frame"
+            width="95%"
+            height="420"
+            frameborder="1">
+            Your browser does not support iframes. Please open
+            <a href="home.html">home.html</a> directly.
+        </iframe>
+    </main>
+
+    <!-- Social Media Footer -->
+    <footer align="center">
+        <hr>
+        <p>
+            <b>Connect With Me:</b> &nbsp;&nbsp;
+            <a href="https://www.linkedin.com" target="_blank" title="Visit LinkedIn">
+                <img src="linkedin.svg" alt="LinkedIn Logo" width="30" height="30" align="middle">
+            </a>
+            &nbsp;&nbsp;
+            <a href="https://github.com" target="_blank" title="Visit GitHub">
+                <img src="github.svg" alt="GitHub Logo" width="30" height="30" align="middle">
+            </a>
+            &nbsp;&nbsp;
+            <a href="https://www.instagram.com" target="_blank" title="Visit Instagram">
+                <img src="instagram.svg" alt="Instagram Logo" width="30" height="30" align="middle">
+            </a>
+            &nbsp;&nbsp;
+            <a href="https://www.youtube.com" target="_blank" title="Visit YouTube">
+                <img src="youtube.svg" alt="YouTube Logo" width="30" height="30" align="middle">
+            </a>
+        </p>
+
+        <p><small>&copy; 2026 My Internship Portfolio &mdash; Built with pure HTML</small></p>
+    </footer>
+
+</body>
+</html>

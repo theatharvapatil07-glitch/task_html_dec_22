@@ -1,0 +1,30 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Frameset//EN"
+    "http://www.w3.org/TR/html4/frameset.dtd">
+<html>
+<head>
+    <title>Bonus: Frameset Split-Screen View</title>
+</head>
+
+<!-- Outer frameset splits the screen left (50%) and right (50%) -->
+<frameset cols="50%,50%">
+
+    <!-- Left pane displays Home page -->
+    <frame src="home.html" name="left_frame" title="Home Page Frame">
+
+    <!-- Right pane is split vertically into Details (50%) and Contact (50%) -->
+    <frameset rows="50%,50%">
+        <frame src="details.html" name="top_right_frame" title="Details Page Frame">
+        <frame src="contact.html" name="bottom_right_frame" title="Contact Page Frame">
+    </frameset>
+
+    <noframes>
+        <body>
+            <h2>Frames Not Supported</h2>
+            <p>Your browser does not support frames. Please return to the
+               <a href="index.html">Main Iframe Page (index.html)</a>.
+            </p>
+        </body>
+    </noframes>
+
+</frameset>
+</html>
